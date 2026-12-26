@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work – OhMayOhMy</title>
+<link rel="icon" href="https://ohmayohmy.com/wp-content/uploads/2024/12/gatito.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500&family=Inter:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101010;--text:#fff;--red:#D0312D;--blue:#0047AB}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:"Inter Tight",sans-serif;font-weight:500}
+a{color:inherit;text-decoration:none}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:2px solid var(--text)}
+.home{width:10%}
+.home img{width:100%;height:auto;display:block;transition:filter 1.7s}
+.home:hover img{filter:blur(2px)}
+nav{display:flex;gap:20px}
+nav a{font-size:25px;border:2px solid var(--text);border-radius:40px;padding:10px 50px}
+nav a:first-child:hover,nav a[aria-current]{background:var(--red);border-color:var(--red);color:#000}
+nav a:last-child:hover{background:var(--blue);border-color:var(--blue);color:#000}
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:100px 0 20px}
+button{font:500 22px "Inter Tight",sans-serif;background:none;color:var(--text);border:0;padding:8px 12px;cursor:pointer;transition:color .4s ease}
+button:hover,button[aria-pressed=true]{color:var(--red)}
+main{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:240px;align-content:start;gap:30px;padding:0 0 50px}
+.card{position:relative;display:block}
+.card[hidden]{display:none}
+.card img{display:block;width:100%;height:240px;object-fit:cover;object-position:top center;border-radius:5px;filter:saturate(129%);transition:filter 1s}
+.card:hover img{filter:saturate(0%)}
+.tags{position:absolute;top:10px;left:10px;right:10px;display:flex;flex-wrap:wrap;gap:2px;opacity:0;transition:opacity .3s}
+.card:hover .tags,.card:focus-visible .tags{opacity:1}
+.tags span{background:transparent;border:1.5px solid #fff;color:#fff;font-size:12pt;line-height:1.2;padding:3px 8px;border-radius:10px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;border-top:2px solid var(--text);padding:20px 20px 10px}
+.email{font:600 25px Inter,sans-serif}
+.email:hover{color:var(--red)}
+.social{display:flex;gap:5px}
+.social a{font-size:25px;padding:.5em;line-height:0}
+.social svg{width:1em;height:1em;fill:currentColor}
+.social a:hover{color:var(--blue)}
+@media(max-width:1024px){main{grid-template-columns:repeat(2,1fr)}nav a{font-size:20px;padding:10px 20px}}
+@media(max-width:767px){main{grid-template-columns:1fr;padding:0 20px}.filters{padding:50px 20px 20px}header{padding:10px}.home{width:50%;padding:10px 0}nav{width:50%;justify-content:flex-end;padding-right:20px}nav a,nav a:first-child:hover,nav a:last-child:hover,nav a[aria-current]{font-size:17px;border:0;padding:5px;background:none;color:var(--text);text-transform:lowercase}nav a:first-child:hover,nav a:last-child:hover{color:var(--red)}footer{justify-content:space-around}.email{font-size:15px}}
+.card.in{animation:appear .4s ease both}
+@keyframes appear{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){.card.in{animation:none}}
+</style>
+</head>
+<body>
+<header>
+ <a class="home" href="index.html"><img src="ohmayohmy-1024x469.webp" alt="OhMayOhMy home"></a>
+ <nav><a href="work.html" aria-current="page">Work</a><a href="mailto:hi@ohmayohmy.com">Contact</a></nav>
+</header>
+<div class="filters"><button data-f="art-direction" aria-pressed="false">Art Direction</button><button data-f="graphic-design" aria-pressed="false">Graphic Design</button><button data-f="web-design" aria-pressed="false">Web Design</button><button data-f="" aria-pressed="true">All</button></div>
+<main>
+  <a class="card" href="https://ohmayohmy.com/2026/05/20/la-burger-de-mi-amiga/" data-c="art-direction graphic-design"><img loading="lazy" decoding="async" src="lbda-1.webp" alt="La Burger de Mi Amiga"><div class="tags"><span>Art Direction</span><span>Graphic Design</span></div></a>
+  <a class="card" href="https://ohmayohmy.com/2026/05/19/tomas-abellan/" data-c="art-direction graphic-design"><img loading="lazy" decoding="async" src="Artboard-1-copy-11.webp" alt="Tomás Abellán"><div class="tags"><span>Art Direction</span><span>Graphic Design</span></div></a>
+  <a class="card" href="https://ohmayohmy.com/2026/01/08/follow-dsound/" data-c="art-direction graphic-design"><img loading="lazy" decoding="async" src="f1.webp" alt="Follow DSound"><div class="tags"><span>Art Direction</span><span>Graphic Design</span></div></a>
+  <a class="card" href="https://ohmayohmy.com/brunch-pops/" data-c=""><img loading="lazy" decoding="async" src="SlowBrunchPopup-artwork-scaled.webp" alt="Brunch Pops"><div class="tags"></div></a>
+  <a class="card" href="https://ohmayohmy.com/2026/01/07/dum-dum-girls/" data-c="graphic-design"><img loading="lazy" decoding="async" src="ddg-scaled.jpg" alt="Dum Dum Girls"><div class="tags"><span>Graphic Design</span></div></a>
+  <a class="card" href="https://ohmayohmy.com/2025/06/13/natto/" data-c="graphic-design"><img loading="lazy" decoding="async" src="Nato1.webp" alt="Natto"><div class="tags"><span>Graphic Design</span></div></a>
+  <a class="card" href="https://ohmayohmy.com/2025/06/14/wine-alphabet/" data-c="web-design"><img loading="lazy" decoding="async" src="Screenshot-2025-06-24-at-23.42.19-scaled.webp" alt="Wine Alphabet"><div class="tags"><span>Web Design</span></div></a>
+  <a class="card" href="https://ohmayohmy.com/2025/07/02/juno-house-club/" data-c="graphic-design web-design"><img loading="lazy" decoding="async" src="Juno1.webp" alt="Juno House Club"><div class="tags"><span>Graphic Design</span><span>Web Design</span></div></a>
+  <a class="card" href="https://ohmayohmy.com/2025/08/08/bodega-jr/" data-c="art-direction graphic-design"><img loading="lazy" decoding="async" src="bjr1.webp" alt="Bodega JR"><div class="tags"><span>Art Direction</span><span>Graphic Design</span></div></a>
+</main>
+<footer>
+ <a class="email" href="mailto:hi@ohmayohmy.com">HI@OHMAYOHMY.COM</a>
+ <div class="social">
+  <a href="https://www.instagram.com/ohmayohmy/" aria-label="Instagram"><svg aria-hidden="true" class="e-font-icon-svg e-fab-instagram" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg></a>
+  <a href="https://www.linkedin.com/in/mayfsouza/" aria-label="LinkedIn"><svg aria-hidden="true" class="e-font-icon-svg e-fab-linkedin" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg></a>
+ </div>
+</footer>
+<script>
+const grid=document.querySelector('main'), cards=[...document.querySelectorAll('.card')], buttons=[...document.querySelectorAll('button')];
+let current='';
+function show(f,animate){
+  current=f;
+  // Keep the height of the full grid, so the footer stays in place
+  grid.style.minHeight='';
+  cards.forEach(c=>{c.hidden=false;c.classList.remove('in')});
+  grid.style.minHeight=grid.offsetHeight+'px';
+  cards.forEach(c=>{
+    c.hidden=f!==''&&!c.dataset.c.split(' ').includes(f);
+    if(animate&&!c.hidden){void c.offsetWidth;c.classList.add('in')}
+  });
+}
+buttons.forEach(b=>b.onclick=()=>{
+  buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  show(b.dataset.f,true);
+});
+addEventListener('resize',()=>show(current,false));
+</script>
+</body>
+</html>
