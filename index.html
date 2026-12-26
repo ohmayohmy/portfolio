@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OhMayOhMy – Brand Design &amp; Art Direction</title>
+<link rel="icon" href="https://ohmayohmy.com/wp-content/uploads/2024/12/gatito.png">
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Inter+Tight:wght@500&family=Inter:ital,wght@0,400;0,600;1,400&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101010;--text:#fff;--red:#D0312D;--blue:#0047AB}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:"Inter Tight",sans-serif;font-weight:500}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:auto}
+
+header .top{display:flex;border-block:2px solid var(--text)}
+nav{width:40.262%;flex-shrink:0;display:flex;justify-content:space-around;align-items:center;gap:10px;padding:15px 0 15px 20px;border-right:2px solid var(--text)}
+nav a{font-size:25px;border:2px solid var(--text);border-radius:40px;padding:10px 50px;transition:.3s}
+nav a:first-child:hover,nav a:first-child:focus-visible{background:var(--red);border-color:var(--red);color:#000}
+nav a:last-child:hover,nav a:last-child:focus-visible{background:var(--blue);border-color:var(--blue);color:#000}
+
+.ticker{flex:1;min-width:0;align-self:center;overflow:hidden;white-space:nowrap}
+.track{display:flex;width:max-content;animation:slide 50s linear infinite}
+.track span{display:flex;align-items:center}
+.track b{font-size:30px;font-weight:400;padding-right:40px}
+.a{font-family:"Inter Tight",sans-serif}
+.s{font-family:"Monsieur La Doulaise",cursive}
+.c{font-family:"Courier Prime",monospace}
+.i{font-family:Inter,sans-serif;font-style:italic;text-decoration:line-through}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.images{display:flex;justify-content:space-between;align-items:center;padding:30px 20px}
+.logo{width:65%;transition:filter 1.5s}
+.logo:hover{filter:brightness(40%) saturate(155%) blur(3.5px) hue-rotate(37deg)}
+.anim{width:30%;border-radius:5px;transition:opacity 1.1s}
+.anim:hover{opacity:.24}
+
+main{padding:20px 20px 40px}
+h1{font-size:40px;line-height:45px;font-weight:500;text-align:justify}
+
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;border-top:2px solid var(--text);padding:20px 20px 10px}
+.email{font:600 25px Inter,sans-serif;transition:color 1s}
+.email:hover{color:var(--red)}
+.social{display:flex;gap:5px}
+.social a{font-size:25px;padding:.5em;line-height:0}
+.social svg{width:1em;height:1em;fill:currentColor}
+.social a:hover{color:var(--blue)}
+
+#song{color:#fff;cursor:pointer}
+#player{position:fixed;z-index:20;width:360px;max-width:calc(100vw - 24px);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+#player.open{visibility:visible;opacity:1}
+#player iframe{display:block;height:min(352px,calc(100vh - 24px));height:min(352px,calc(100dvh - 24px))}
+@media(max-width:767px){#player{left:12px!important;right:12px;top:auto!important;bottom:calc(12px + env(safe-area-inset-bottom,0px));width:auto;max-width:none}}
+@media(max-width:1024px){nav a{font-size:20px;padding:10px 20px}}
+@media(max-width:767px){
+ header .top{flex-direction:column;border-top:0}
+ nav{width:100%;padding:10px 0;border-right:0;border-bottom:2px solid var(--text)}
+ .ticker{width:100%;flex:none;padding:10px 0}
+ .track b{font-size:25px}
+ .images{flex-direction:column;padding:20px 20px 0}
+ .logo{width:100%;margin-bottom:20px}
+ .anim{width:100%}
+ main{padding-block:20px}
+ h1{font-size:25px;line-height:1.2}
+ footer{justify-content:space-around}
+ .email{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.track{animation:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <nav><a href="https://ohmayohmy.com/work/">Work</a><a href="mailto:hi@ohmayohmy.com">Contact</a></nav>
+  <div class="ticker"><div class="track"><span><b class="a">graphic design</b><b class="s">brand design</b><b class="c">web design</b><b class="i">illustration</b><b class="a">graphic design</b><b class="s">brand design</b><b class="c">web design</b><b class="i">illustration</b></span><span aria-hidden="true"><b class="a">graphic design</b><b class="s">brand design</b><b class="c">web design</b><b class="i">illustration</b><b class="a">graphic design</b><b class="s">brand design</b><b class="c">web design</b><b class="i">illustration</b></span></div></div>
+ </div>
+ <div class="images">
+  <img class="logo" src="ohmayohmy-1024x469.webp" alt="OhMayOhMy">
+  <img class="anim" src="Comp-1_1.gif" alt="Animation from May’s portfolio">
+ </div>
+</header>
+<main><h1>May is a multidisciplinary designer based in Barcelona. She has experience with brand, graphic and web design, following brand guidelines  and also establishing them if needed. Her areas of expertise are music, tourism and Food &amp; Beverages. Favorite colors are <span style="color:#D0312D">red</span> and <span style="color:#0047AB">cobalt blue</span>, her favorite design tools are Illustrator, Photoshop and Figma, brand development is her preferred design segment and her username everywhere comes from the song <a id="song" aria-controls="player" aria-expanded="false" href="https://open.spotify.com/track/2OFrAsP5Vrcb0DtsPNsm54" rel="noopener noreferrer" target="_blank"><i><u>My Kind of Woman by Mac Demarco.</u></i></a></h1></main>
+<footer>
+ <a class="email" href="mailto:hi@ohmayohmy.com">HI@OHMAYOHMY.COM</a>
+ <div class="social">
+  <a href="https://www.instagram.com/ohmayohmy/" aria-label="Instagram"><svg aria-hidden="true" class="e-font-icon-svg e-fab-instagram" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg></a>
+  <a href="https://www.linkedin.com/in/mayfsouza/" aria-label="LinkedIn"><svg aria-hidden="true" class="e-font-icon-svg e-fab-linkedin" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg></a>
+ </div>
+</footer>
+<div id="player" role="dialog" aria-label="Spotify player">
+ <iframe data-testid="embed-iframe" title="Spotify player" style="border-radius:12px" src="https://open.spotify.com/embed/track/2OFrAsP5Vrcb0DtsPNsm54?utm_source=generator&si=1dc7223e760d438b" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</div>
+<script>
+const a=document.getElementById('song'),p=document.getElementById('player');let t;
+function open(){clearTimeout(t);p.classList.add('open');a.setAttribute('aria-expanded','true');
+ const r=a.getClientRects()[0],w=p.offsetWidth,h=p.offsetHeight;
+ p.style.left=Math.max(12,Math.min(r.left,document.documentElement.clientWidth-w-12))+'px';
+ let y=r.top-h-8;if(y<12)y=Math.min(r.bottom+8,innerHeight-h-12);
+ p.style.top=Math.max(12,y)+'px';}
+function close(){clearTimeout(t);p.classList.remove('open');a.setAttribute('aria-expanded','false');}
+function later(){clearTimeout(t);t=setTimeout(close,400);}
+[a,p].forEach(e=>{e.addEventListener('pointerenter',v=>{if(v.pointerType==='mouse')e===a?open():clearTimeout(t)});
+ e.addEventListener('pointerleave',v=>{if(v.pointerType==='mouse')later()});});
+let touch=false;a.addEventListener('pointerdown',v=>touch=v.pointerType!=='mouse');
+a.addEventListener('click',e=>{if(touch&&!p.classList.contains('open')){e.preventDefault();open();}touch=false;});
+a.addEventListener('focus',()=>{if(a.matches(':focus-visible'))open()});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+addEventListener('pointerdown',e=>{if(!p.contains(e.target)&&!a.contains(e.target))close()});
+addEventListener('scroll',close,{passive:true});
+</script>
+</body>
+</html>
